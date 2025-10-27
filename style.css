@@ -1,0 +1,320 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+
+}
+
+#nav{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    padding: 3vw 10vw;
+}
+#nav nleft
+{
+    display: flex;
+    gap: 30px;
+
+}
+#nav a{
+    display: inline-block;
+    font-size: 12px;
+    text-decoration: none;
+    color: #000;
+}
+#nav #centeratag{
+    font-size: 14px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#hero{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 15vw;
+    padding: 0 10vw;
+    
+
+}
+#sustain{
+    width: 10vw;
+
+}
+#sustain p{
+    text-transform: capitalize;
+    font-weight: 100;
+    line-height: 1;
+    font-size: 12px;
+    margin: 10px 0;
+}
+#sustain #susimagewrapper{
+    position: relative;
+    overflow: hidden;
+ width: 100%;
+ height: 15vw;
+ 
+ 
+}
+#susimagewrapper img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#ephemeral{
+    position: relative;
+    width: 30vw;
+    min-height: 42vw;
+   
+}
+
+#ephemeral img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#ephemeral p{
+    margin-top: 30px;
+    font-size: 1.2vw;
+    letter-spacing: -.02vw;
+    line-height: 1.2;
+    width: 42%;
+   
+}
+#ephemeral #headings{
+    top: -18%;
+    left: -20%;
+    position: absolute;
+}
+#ephemeral h1{
+    letter-spacing: -.6vw;
+    line-height: 1;
+    font-size: 6vw;
+    font-weight: 100;
+}
+#visit{
+    display: flex;
+    gap: 12px;
+    margin-left: 2vw;
+    align-items: center;
+}
+#circlev{
+    border-radius: 50%;
+    border: 2px solid #5e5e5e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3vw;
+    height: 3vw;
+}
+  #circlev i{
+    color: #5e5e5e;
+    font-size: 20px;
+}
+#visit h3{
+    color: #525252;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    
+}
+#motive{
+    margin: 7vw;
+    display: flex;
+    padding: 3vw 10vw;
+    justify-content: space-between;
+
+}
+#motive h3{
+    color: #494848;
+}
+#motive p{
+  position: relative;
+   right: 0;
+   width: 80%;
+   font-weight: 600;
+    text-align: right;
+    font-size: 1.5vw;
+    
+   line-height: 2;
+}
+#motive span{
+    display: inline-block;
+    width: 80px;
+    height: 30px;
+    border-radius: 100px;
+    margin: 0 12px;
+    margin-bottom: -9px;
+}
+
+#motive #onespan{
+ width: 50px;
+ height: 30px;
+ background-image: url(pics/bluegirl.jpg);
+ background-size:cover;
+ background-position: 0% 55%;
+}
+#motive #twospan{
+width: 80px;
+ height: 35px;
+  background-image: url(pics/shaljam.jpg);
+ background-size:cover;
+ background-position: 0% 48%;
+}
+#motive #threespan
+{
+width: 50px;
+ height: 30px;
+  background-image: url(pics/grass.jpg);
+ background-size:cover;
+ background-position: 0% 55%;
+}
+#pictures{
+    display: flex;
+    justify-content: space-between;
+    padding: 1vw;
+    padding-left: 20vw;
+    padding-right: 14vw;
+}
+#firstpic{
+    width: 17vw;
+}
+#firstpic #picimg,#secpic #picimg{
+  width: 100%;
+  height: 24vw;
+  margin-bottom: 1vw;
+  
+}
+ #picimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#firstpic h1,#secpic h1{
+    letter-spacing: -.1vw;
+    font-size: 2vw;
+}
+#firstpic p{
+    opacity: .8;
+    font-size: 1vw;
+    margin-top: 10px;
+}
+#secpic{
+    display: flex;
+    
+    flex-direction: column;
+    align-items: end;
+    width: 19vw;
+
+}
+#secpic #picimg{
+  width: 100%;
+  height: 30vw;
+  margin-bottom: 1vw;
+  
+}
+#secpic p{
+   opacity: .8;
+    width: 80%;
+    text-align: right;
+    
+}
+#banner{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 8vw;
+}
+#bimg{
+    width: 65%;
+    height: 85vh;
+    background-color: red;
+}
+#bimg img{
+    width: 100%;
+    height: 100%;
+    object-position: 0% 85%;
+    object-fit: cover;
+}
+#btext{
+    width: 35%;
+    padding: 0 3vw;
+}
+#btext h1{
+    font-size: 1.8vw;
+    font-weight: 400;
+    letter-spacing: -.1vw;
+    line-height: 1.2;
+}
+#btext p{
+    margin-top: 5px;
+    width: 70%;
+    font-size: .9vw;
+}
+#future{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    margin-top: 10%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+
+}
+#future video{
+    opacity: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%) ;
+    width: 100%;
+    height: 100%;
+}
+#ftext{
+    display: flex;
+    font-weight: 600;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 9999;
+    background-color: #fff;
+    padding: .8vw 1vw;
+    border-radius: 18px;
+}
+
+#ftext button{
+    padding: .8vw 1.7vw;
+    font-size: .9vw;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-top: 10px;
+    border-radius: 100px;
+    background-color: #fff;
+    border: 1px solid #5e5e5e;
+    color: #434242;
+}
+#imgntext img,
+#imgntext canvas {
+  width: 100%;      /* or fixed width like 400px */
+  height: auto;     /* maintain aspect ratio */
+  display: block;   /* remove inline display issues */
+}
